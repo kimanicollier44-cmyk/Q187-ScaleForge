@@ -1,0 +1,1 @@
+# no runtime dependencies (pure Python 3.12 stdlib)\n

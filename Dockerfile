@@ -1,0 +1,6 @@
+FROM python:3.12-slim
+WORKDIR /app
+COPY main.py ./
+COPY README.md ./
+COPY ABOUT.txt ./
+CMD ["python", "main.py", "checks"]

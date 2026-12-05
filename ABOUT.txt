@@ -1,0 +1,1 @@
+Q187-ScaleForge by Darion Kellar: the next-wave planner for the Q187 family: generates collision-checked 187-name waves in the family style against the full 9,537-name bank, and plans data-module splits that keep every file under the 5.2 MB connector cap, with wave, split, and plan modes Deterministic. Stdlib-only. Receipt-checked. Pytest-verified.
